@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORE | Admin Panel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Orbitron:wght@500;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page-body">
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand" aria-label="CORE home">
+            <img src="maincore.jpeg" alt="CORE logo" class="nav-logo-image">
+            <span class="nav-logo-text">CORE</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="assets.html">Assets</a></li>
+            <li><a href="list-asset.html">List Assets</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+        <form class="nav-search" action="#" method="get">
+            <input type="search" name="q" placeholder="Search control tools" aria-label="Search admin tools">
+        </form>
+    </nav>
+
+    <main class="page-shell admin-page admin-auth-page">
+        <section class="page-intro compact-intro">
+            <p class="eyebrow">Admin Control Suite</p>
+            <h1>Run CORE with secure access, premium oversight, and faster operator flow.</h1>
+            <p>Authentication, approvals, asset publishing, user management, and withdrawal monitoring now live in one polished command space designed around the CORE classic style.</p>
+        </section>
+
+        <section class="auth-hero-panel admin-auth-hero">
+            <div class="auth-hero-copy">
+                <p class="core-label">Classic CORE Access</p>
+                <h1>Admin tools with a sharper, more trusted front door.</h1>
+                <p class="auth-lead">This admin page now merges secure sign in and platform operations into a single high-clarity workspace, making it easier for your team to move from access to action without switching screens.</p>
+
+                <div class="auth-option-grid admin-option-grid">
+                    <article class="auth-option-card">
+                        <span class="auth-option-kicker">Secure Entry</span>
+                        <h2>Login, register staff, and confirm who can touch live records.</h2>
+                        <p>Keep access cleaner with role-based onboarding, protected sessions, and faster operator verification.</p>
+                    </article>
+                    <article class="auth-option-card">
+                        <span class="auth-option-kicker">Live Oversight</span>
+                        <h2>Watch funding, approvals, and user movements from one admin surface.</h2>
+                        <p>Reduce manual back and forth by keeping operational checkpoints close to your action tables.</p>
+                    </article>
+                    <article class="auth-option-card">
+                        <span class="auth-option-kicker">Brand Presence</span>
+                        <h2>Use a richer CORE look that feels premium and current.</h2>
+                        <p>Glass panels, gold edge glow, soft depth, and intentional spacing give the back office a more confident feel.</p>
+                    </article>
+                </div>
+
+                <div class="admin-ribbon-row">
+                    <article class="admin-ribbon-card">
+                        <strong>08</strong>
+                        <span>Pending verifications</span>
+                    </article>
+                    <article class="admin-ribbon-card">
+                        <strong>05</strong>
+                        <span>Assets awaiting publish</span>
+                    </article>
+                    <article class="admin-ribbon-card">
+                        <strong>24/7</strong>
+                        <span>Ops visibility</span>
+                    </article>
+                </div>
+            </div>
+
+            <aside class="auth-card-main admin-access-card">
+                <div class="auth-card-top">
+                    <div>
+                        <p class="core-label">Operator Access</p>
+                        <h2 class="admin-access-title">Admin sign in and staff onboarding</h2>
+                    </div>
+                    <div class="auth-badge-row">
+                        <span>Protected</span>
+                        <span>Role Aware</span>
+                    </div>
+                </div>
+
+                <div class="auth-tabs" role="tablist" aria-label="Admin authentication tabs">
+                    <button class="tab-button active" type="button" data-tab="register" aria-selected="true">Register Staff</button>
+                    <button class="tab-button" type="button" data-tab="login" aria-selected="false">Admin Login</button>
+                </div>
+
+                <div class="auth-social-grid">
+                    <button class="auth-social-button" type="button">Invite by Email</button>
+                    <button class="auth-social-button" type="button">Quick Access Code</button>
+                </div>
+
+                <form class="site-form auth-form active" id="register-form">
+                    <label>
+                        Full Name
+                        <input type="text" name="name" placeholder="Enter team member name" required>
+                    </label>
+                    <label>
+                        Work Email
+                        <input type="email" name="contact" placeholder="name@coreassets.com" required>
+                    </label>
+                    <label>
+                        Admin Role
+                        <select name="role" required>
+                            <option value="">Select a role</option>
+                            <option value="super-admin">Super Admin</option>
+                            <option value="finance">Finance Manager</option>
+                            <option value="asset-ops">Asset Operations</option>
+                            <option value="support">Support Lead</option>
+                        </select>
+                    </label>
+                    <label>
+                        Password
+                        <div class="auth-password-wrap">
+                            <input type="password" name="password" placeholder="Create secure access password" required>
+                            <button type="button" class="password-toggle" aria-label="Show password">Show</button>
+                        </div>
+                    </label>
+                    <label>
+                        Approval Notes
+                        <textarea name="approvalNotes" rows="3" placeholder="Why this operator needs access"></textarea>
+                    </label>
+                    <button type="submit" class="button button-primary">Create Admin Access</button>
+                    <p class="auth-switch">Already onboarded? <button type="button" class="auth-switch-button" data-target-tab="login">Sign in here</button></p>
+                </form>
+
+                <form class="site-form auth-form" id="login-form">
+                    <label>
+                        Email or Admin ID
+                        <input type="text" name="contact" placeholder="Enter email or operator ID" required>
+                    </label>
+                    <label>
+                        Password
+                        <div class="auth-password-wrap">
+                            <input type="password" name="password" placeholder="Enter password" required>
+                            <button type="button" class="password-toggle" aria-label="Show password">Show</button>
+                        </div>
+                    </label>
+                    <label>
+                        Security Code
+                        <input type="text" name="securityCode" placeholder="6-digit confirmation code">
+                    </label>
+                    <button type="submit" class="button button-primary">Login to Control Center</button>
+                    <p class="auth-switch">Need to add a new operator? <button type="button" class="auth-switch-button" data-target-tab="register">Register staff</button></p>
+                </form>
+
+                <p class="auth-note" id="auth-feedback">Use this access panel for internal team entry, role assignment, and secure admin authentication before making live CORE updates.</p>
+            </aside>
+        </section>
+
+        <section class="stats-grid" id="admin-stats">
+            <article>
+                <strong>12</strong>
+                <p>Pending investment confirmations</p>
+            </article>
+            <article>
+                <strong>N4.8M</strong>
+                <p>Capital under active review</p>
+            </article>
+            <article>
+                <strong>36</strong>
+                <p>Users requiring support response</p>
+            </article>
+            <article>
+                <strong>09</strong>
+                <p>Withdrawals queued for payout</p>
+            </article>
+        </section>
+
+        <section class="admin-feature-grid">
+            <article class="dashboard-card admin-mini-panel">
+                <p class="core-label">Session Security</p>
+                <h3>Keep operator access tight.</h3>
+                <ul class="check-list admin-check-list">
+                    <li>Enable 2-step verification for finance actions</li>
+                    <li>Review unusual sign-in attempts before approval</li>
+                    <li>Expire shared-device sessions automatically</li>
+                </ul>
+            </article>
+            <article class="dashboard-card admin-mini-panel">
+                <p class="core-label">Client Experience</p>
+                <h3>Stay ahead of support bottlenecks.</h3>
+                <ul class="check-list admin-check-list">
+                    <li>Send payout status updates faster</li>
+                    <li>Flag delayed approvals with internal notes</li>
+                    <li>Highlight high-value investors for priority handling</li>
+                </ul>
+            </article>
+            <article class="dashboard-card admin-mini-panel">
+                <p class="core-label">Publishing Flow</p>
+                <h3>Launch assets with fewer missing fields.</h3>
+                <ul class="check-list admin-check-list">
+                    <li>Track location, ROI, and payout structure</li>
+                    <li>Store manager assignment before publish</li>
+                    <li>Mark featured assets directly from the form</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="dashboard-layout">
+            <article class="dashboard-card">
+                <div class="card-heading">
+                    <div>
+                        <h2>Asset Management</h2>
+                        <p class="admin-card-copy">Create and refine listings with richer metadata for smoother admin control and cleaner asset presentation.</p>
+                    </div>
+                </div>
+                <form class="site-form admin-asset-form" id="admin-asset-form">
+                    <input type="hidden" name="assetId">
+                    <label>
+                        Asset Name
+                        <input type="text" name="name" required>
+                    </label>
+                    <label>
+                        Asset Type
+                        <input type="text" name="type" required>
+                    </label>
+                    <label>
+                        Total Cost
+                        <input type="number" name="totalCost" required>
+                    </label>
+                    <label>
+                        Amount Raised
+                        <input type="number" name="amountRaised" required>
+                    </label>
+                    <label>
+                        Expected Daily Income
+                        <input type="number" name="dailyIncome" required>
+                    </label>
+                    <label>
+                        Asset Location
+                        <input type="text" name="location" placeholder="Lagos, Abuja, Port Harcourt">
+                    </label>
+                    <label>
+                        Expected ROI
+                        <input type="text" name="roi" placeholder="18% annual target">
+                    </label>
+                    <label>
+                        Payout Cycle
+                        <select name="payoutCycle">
+                            <option value="Daily">Daily</option>
+                            <option value="Weekly">Weekly</option>
+                            <option value="Monthly">Monthly</option>
+                        </select>
+                    </label>
+                    <label>
+                        Available Slots
+                        <input type="number" name="slots" placeholder="120">
+                    </label>
+                    <label>
+                        Assigned Manager
+                        <input type="text" name="manager" placeholder="Operations lead">
+                    </label>
+                    <label>
+                        Description
+                        <textarea name="description" rows="4" required></textarea>
+                    </label>
+                    <label>
+                        Image URL / File Name
+                        <input type="text" name="image" value="Image1.jpeg" required>
+                    </label>
+                    <label>
+                        Status
+                        <select name="status" required>
+                            <option value="Funding">Funding</option>
+                            <option value="Active">Active</option>
+                            <option value="Closed">Closed</option>
+                        </select>
+                    </label>
+                    <label>
+                        Visibility
+                        <select name="visibility">
+                            <option value="featured">Featured</option>
+                            <option value="standard">Standard</option>
+                            <option value="internal-review">Internal Review</option>
+                        </select>
+                    </label>
+                    <label class="admin-form-span">
+                        Internal Verification Note
+                        <textarea name="internalNote" rows="3" placeholder="Add payout cautions, compliance note, or review reminder"></textarea>
+                    </label>
+                    <button type="submit" class="button button-primary">Save Asset</button>
+                </form>
+                <div id="admin-asset-table"></div>
+            </article>
+
+            <article class="dashboard-card">
+                <div class="card-heading">
+                    <div>
+                        <h2>Operations Studio</h2>
+                        <p class="admin-card-copy">Use the added controls below to manage approvals, user security, and platform communication from one admin card.</p>
+                    </div>
+                </div>
+                <div class="button-group admin-action-row">
+                    <button type="button" class="auth-social-button">Approve Deposits</button>
+                    <button type="button" class="auth-social-button">Review KYC</button>
+                    <button type="button" class="auth-social-button">Freeze Account</button>
+                    <button type="button" class="auth-social-button">Send Broadcast</button>
+                </div>
+
+                <form class="site-form admin-ops-form">
+                    <label>
+                        Broadcast Title
+                        <input type="text" name="broadcastTitle" placeholder="Scheduled maintenance update">
+                    </label>
+                    <label>
+                        Priority Channel
+                        <select name="priorityChannel">
+                            <option value="all">All users</option>
+                            <option value="investors">Investors only</option>
+                            <option value="asset-owners">Asset owners</option>
+                            <option value="internal">Internal team</option>
+                        </select>
+                    </label>
+                    <label class="admin-form-span">
+                        Broadcast Message
+                        <textarea name="broadcastMessage" rows="3" placeholder="Write a short platform-wide message"></textarea>
+                    </label>
+                </form>
+
+                <p class="table-note">Use the asset form to update funding totals, income estimates, payout structure, descriptions, and visibility. User balances, earnings, withdrawals, KYC state, and account access should all be tracked from the tables below.</p>
+
+                <h3 class="subheading">Investment Requests</h3>
+                <div id="admin-investments-table"></div>
+
+                <h3 class="subheading">Asset Submissions</h3>
+                <div id="admin-submissions-table"></div>
+
+                <h3 class="subheading">Users</h3>
+                <div id="admin-users-table"></div>
+
+                <h3 class="subheading">Withdrawals</h3>
+                <div id="admin-withdrawals-table"></div>
+            </article>
+        </section>
+
+        <section class="auth-detail-grid admin-detail-grid">
+            <article class="auth-detail-card">
+                <p class="core-label">Necessary Options Added</p>
+                <h2>What changed in this admin upgrade</h2>
+                <ul class="check-list auth-check-list">
+                    <li>Integrated login and staff registration directly into admin</li>
+                    <li>Added richer asset fields like location, ROI, payout cycle, and manager</li>
+                    <li>Included quick ops actions for KYC, deposits, account freeze, and broadcast</li>
+                </ul>
+            </article>
+
+            <article class="auth-detail-card auth-detail-card-accent">
+                <p class="core-label">Visual Direction</p>
+                <h2>More trendy, still classy, and still recognizably CORE.</h2>
+                <p>The page keeps the established navy-and-gold identity, then adds sleeker spotlight effects, cleaner admin hierarchy, and better card rhythm so the workspace feels more premium without losing trust.</p>
+                <a href="dashboard.html" class="button button-primary">Open Dashboard</a>
+            </article>
+        </section>
+    </main>
+
+    <a href="https://wa.me/2348034883922" class="whatsapp-float" target="_blank" rel="noreferrer" aria-label="Chat with CORE on WhatsApp">WhatsApp</a>
+
+    <script src="app.js"></script>
+    <script>
+        const authTabs = document.querySelectorAll('.tab-button');
+        const authForms = document.querySelectorAll('.auth-form');
+        const authSwitchButtons = document.querySelectorAll('.auth-switch-button');
+        const passwordToggles = document.querySelectorAll('.password-toggle');
+        const authFeedback = document.getElementById('auth-feedback');
+        const registerForm = document.getElementById('register-form');
+        const loginForm = document.getElementById('login-form');
+
+        function activateTab(tabName) {
+            const targetId = `${tabName}-form`;
+
+            authTabs.forEach((button) => {
+                const isActive = button.dataset.tab === tabName;
+                button.classList.toggle('active', isActive);
+                button.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            });
+
+            authForms.forEach((form) => {
+                form.classList.toggle('active', form.id === targetId);
+            });
+        }
+
+        authTabs.forEach((tab) => {
+            tab.addEventListener('click', () => {
+                activateTab(tab.dataset.tab);
+            });
+        });
+
+        authSwitchButtons.forEach((button) => {
+            button.addEventListener('click', () => {
+                activateTab(button.dataset.targetTab);
+            });
+        });
+
+        passwordToggles.forEach((button) => {
+            button.addEventListener('click', () => {
+                const input = button.previousElementSibling;
+                const showPassword = input.type === 'password';
+                input.type = showPassword ? 'text' : 'password';
+                button.textContent = showPassword ? 'Hide' : 'Show';
+                button.setAttribute('aria-label', showPassword ? 'Hide password' : 'Show password');
+            });
+        });
+
+        registerForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            authFeedback.textContent = 'Admin access created. Redirecting to the control center...';
+            window.setTimeout(() => {
+                window.location.href = 'admin.html';
+            }, 500);
+        });
+
+        loginForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            authFeedback.textContent = 'Login successful. Opening the admin control center...';
+            window.setTimeout(() => {
+                window.location.href = 'admin.html';
+            }, 500);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CORE Asset Management Ltd.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand" aria-label="CORE home">
+            <img src="maincore.jpeg" alt="CORE logo" class="nav-logo-image">
+            <span class="nav-logo-text">CORE</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="assets.html">Assets</a></li>
+            <li><a href="list-asset.html">List Assets</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="auth.html">Login</a></li>
+        </ul>
+        <form class="nav-search" action="#" method="get">
+            <input type="search" name="q" placeholder="Explore Core" aria-label="Search assets">
+        </form>
+    </nav>
+
+    <main>
+        <!-- HERO (ONLY IMAGE FIRST) -->
+        <section class="hero">
+            <div class="hero-overlay">
+                <div class="hero-brand-image-wrap">
+                    <img src="main.jpeg" alt="CORE Asset Management" class="hero-brand-image">
+                </div>
+                <p>
+                    Own real-world assets, earn daily income, and withdraw on your terms,
+                    all from one powerful platform. Own. Earn. Control. The
+                    <span class="hero-core-inline">CORE</span> of Asset Wealth.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="how-it-works.html" class="btn primary">HOW IT WORKS</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section ecosystem-section">
+            <div class="ecosystem-layout">
+                <div class="ecosystem-visual">
+                    <img src="ill.jpeg" alt="CORE digital ecosystem illustration" class="ecosystem-image">
+                </div>
+                <div class="ecosystem-copy">
+                    <h2 class="ecosystem-title">PURPOSE</h2>
+                    <p>
+                        CORE is an integrated digital ecosystem designed to bridge access to asset-based opportunities,
+                        where participation is not limited to ownership alone but extends into management and value
+                        creation. Within this environment, users are able to engage with assets in flexible ways,
+                        whether by taking fractional positions in existing opportunities or by introducing their own
+                        assets into a structured management framework.
+                    </p>
+                    <p>
+                        The platform provides ongoing visibility into performance and earnings, while also enabling
+                        controlled liquidity through a withdrawal process that aligns with its broader operational model.
+                        Altogether, it presents a streamlined yet dynamic space where asset interaction, income
+                        generation, and financial movement coexist within a single, cohesive system.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="core-section">
+            <div class="core-trust">
+                <div>
+                    <p class="core-label">Trust &amp; Operations</p>
+                    <h2>Clear process. Manual control. Direct oversight.</h2>
+                    <p>No payment gateway is used in this MVP. Investments, balances, earnings, and withdrawals are all handled and updated manually by the admin team.</p>
+                </div>
+                <ul class="check-list">
+                    <li>Bank transfer confirmation by admin</li>
+                    <li>Manual earnings and balance updates</li>
+                    <li>Withdrawal tracking from pending to paid</li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="core-main">
+            <section class="core-hero">
+                <div class="core-hero-copy">
+                    <p class="core-label">CORE Asset Management Ltd</p>
+                    <h1>Invest in assets. List your assets. Track your growth with clarity.</h1>
+                    <p class="core-lead">CORE gives users a simple and trusted way to access fractional asset investment, managed asset operations, earnings updates, and manual withdrawal support.</p>
+                    <div class="core-actions">
+                        <a href="assets.html" class="core-button core-button-dark">Invest in Assets</a>
+                        <a href="list-asset.html" class="core-button core-button-light">List Your Asset</a>
+                    </div>
+                    <div class="core-tags">
+                        <span>Manual payment process</span>
+                        <span>Admin-controlled updates</span>
+                        <span>Mobile-first experience</span>
+                    </div>
+                </div>
+
+                <div class="core-hero-media">
+                    <div class="core-image-frame">
+                        <img src="core.jpeg" alt="CORE Asset Management branding">
+                    </div>
+                    <div class="core-stat-row">
+                        <article>
+                            <strong>3</strong>
+                            <span>Featured assets</span>
+                        </article>
+                        <article>
+                            <strong>N2.48M</strong>
+                            <span>Raised so far</span>
+                        </article>
+                        <article>
+                            <strong>Manual</strong>
+                            <span>Verified updates</span>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="core-section">
+                <div class="core-section-heading">
+                    <p class="core-label">How It Works</p>
+                    <h2>Two simple ways to use CORE</h2>
+                </div>
+                <div class="core-two-column">
+                    <article class="core-panel">
+                        <h3>Invest in Assets</h3>
+                        <p>Choose an asset, submit your amount, complete payment by bank transfer, and wait for manual confirmation from the CORE team.</p>
+                    </article>
+                    <article class="core-panel">
+                        <h3>List Your Asset</h3>
+                        <p>Submit your car, bus, or keke for management and let CORE handle operations while your earnings are updated manually.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="core-section">
+                <div class="core-section-heading core-section-heading-inline">
+                    <div>
+                        <p class="core-label">Featured Assets</p>
+                        <h2>Current opportunities on the platform</h2>
+                    </div>
+                    <a href="assets.html" class="core-link">View all assets</a>
+                </div>
+                <div class="asset-grid core-asset-grid" id="featured-assets">
+                    <article class="core-panel asset-preview">
+                        <h3>Mini Bus</h3>
+                        <p>Steady route-based returns with monitored daily operations.</p>
+                    </article>
+                    <article class="core-panel asset-preview">
+                        <h3>Keke</h3>
+                        <p>Accessible entry point for users looking at active local transport assets.</p>
+                    </article>
+                    <article class="core-panel asset-preview">
+                        <h3>Private Fleet</h3>
+                        <p>Managed asset growth with transparent admin-reviewed performance updates.</p>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <section class="core-section">
+            <div class="core-support">
+                <div>
+                    <p class="core-label">Support</p>
+                    <h2>Speak with CORE directly on WhatsApp.</h2>
+                    <p>For payment proof, investment support, and asset management follow-up.</p>
+                </div>
+                <a href="https://wa.me/2348034883922" class="core-button core-button-dark" target="_blank" rel="noreferrer">Chat on WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="core-footer">
+        <div class="core-footer-inner">
+            <div>
+                <h3>CORE Asset Management Ltd</h3>
+                <p>Invest in assets, list your own asset, and track updates through one clear platform.</p>
+            </div>
+            <div>
+                <p>Email: support@coreassets.com</p>
+                <p>Phone: +234 803 488 3922</p>
+                <p>Address: Lagos, Nigeria</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/2348034883922" class="whatsapp-float" target="_blank" rel="noreferrer">WhatsApp</a>
+
+    <script src="app.js"></script>
+</body>
+</html>

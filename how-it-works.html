@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORE | How It Works</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <img src="maincore.jpeg" alt="CORE logo" class="brand-image">
+            <span>CORE</span>
+        </a>
+        <nav class="site-nav">
+            <a href="index.html">Home</a>
+            <a href="how-it-works.html" class="active">Assets</a>
+            <a href="assets.html">List Assets</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="admin.html">Login</a>
+        </nav>
+        <a href="auth.html" class="nav-cta">Sign-in</a>
+    </header>
+
+    <main class="page-shell">
+        <section class="page-intro">
+            <p class="eyebrow">How It Works</p>
+            <h1>Understand the full CORE user journey before you start.</h1>
+            <p>Everything in this MVP runs with manual payment confirmation, manual earnings updates, and admin-controlled records.</p>
+        </section>
+
+        <section class="dual-flow">
+            <article class="flow-card">
+                <p class="flow-tag">A. Invest</p>
+                <h2>Fractional Ownership Flow</h2>
+                <ol class="step-list">
+                    <li>Choose an asset from the listing page.</li>
+                    <li>Invest any amount by filling the investment form.</li>
+                    <li>Send payment through manual bank transfer.</li>
+                    <li>CORE confirms payment and updates your dashboard.</li>
+                    <li>Earn from daily income as the asset operates.</li>
+                </ol>
+                <a href="invest.html" class="button button-primary">Start Investing</a>
+            </article>
+            <article class="flow-card">
+                <p class="flow-tag">B. List Your Asset</p>
+                <h2>Full Ownership Management Flow</h2>
+                <ol class="step-list">
+                    <li>Submit your asset details through the listing form.</li>
+                    <li>CORE reviews and contacts you manually.</li>
+                    <li>Your asset is managed to generate income.</li>
+                    <li>Earnings are tracked and updated in your profile.</li>
+                    <li>You request withdrawals when funds are available.</li>
+                </ol>
+                <a href="list-asset.html" class="button button-secondary">List an Asset</a>
+            </article>
+        </section>
+
+        <section class="system-rules">
+            <div class="section-heading">
+                <p class="eyebrow">System Rules</p>
+                <h2>Important MVP notes</h2>
+            </div>
+            <div class="rules-grid">
+                <article class="info-card">
+                    <h3>No payment gateway</h3>
+                    <p>All users pay through bank transfer only.</p>
+                </article>
+                <article class="info-card">
+                    <h3>No auto earnings engine</h3>
+                    <p>Admin updates earnings, balances, and funding totals manually.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Manual withdrawal processing</h3>
+                    <p>Requests move from pending to approved to paid after offline confirmation.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/2348034883922" class="whatsapp-float" target="_blank" rel="noreferrer">WhatsApp</a>
+    <script src="app.js"></script>
+</body>
+</html>

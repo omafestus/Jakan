@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORE | Authentication</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Orbitron:wght@500;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page-body">
+    <header class="navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="maincore.jpeg" alt="CORE logo" class="nav-logo-image">
+            <span class="nav-logo-text">CORE</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="assets.html">Assets</a></li>
+            <li><a href="list-asset.html">List Assets</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="auth.html">Login</a></li>
+        </ul>
+
+        <div class="nav-search">
+            <input type="search" placeholder="Search CORE">
+        </div>
+    </header>
+
+    <main class="page-shell auth-page">
+        <section class="auth-hero-panel">
+            <div class="auth-hero-copy">
+                <p class="core-label">Secure Access</p>
+                <h1>Enter the CORE ecosystem with clarity and confidence.</h1>
+                <p class="auth-lead">Create an account to track investments, manage listed assets, monitor earnings, and stay connected to CORE's manual review process in one premium dashboard experience.</p>
+
+                <div class="auth-option-grid">
+                    <article class="auth-option-card">
+                        <span class="auth-option-kicker">Investor Access</span>
+                        <h2>Track live opportunities and earnings records.</h2>
+                        <p>Keep your asset activity, payment updates, and withdrawal flow in one place.</p>
+                    </article>
+                    <article class="auth-option-card">
+                        <span class="auth-option-kicker">Asset Owner Portal</span>
+                        <h2>List and monitor managed assets with oversight.</h2>
+                        <p>Submit assets for review and follow performance updates through the admin-managed process.</p>
+                    </article>
+                    <article class="auth-option-card">
+                        <span class="auth-option-kicker">Manual Verification</span>
+                        <h2>Every update is reviewed for trust and accuracy.</h2>
+                        <p>CORE combines premium presentation with direct human confirmation for payments and withdrawals.</p>
+                    </article>
+                </div>
+            </div>
+
+            <aside class="auth-card auth-card-main">
+                <div class="auth-card-top">
+                    <p class="core-label">Member Access</p>
+                    <div class="auth-badge-row">
+                        <span>Protected</span>
+                        <span>Verified</span>
+                    </div>
+                </div>
+
+                <div class="auth-tabs" role="tablist" aria-label="Authentication tabs">
+                    <button class="tab-button active" type="button" data-tab="register" aria-selected="true">Register</button>
+                    <button class="tab-button" type="button" data-tab="login" aria-selected="false">Login</button>
+                </div>
+
+                <div class="auth-social-grid" aria-label="Quick access options">
+                    <button class="auth-social-button" type="button">Continue with Email</button>
+                    <button class="auth-social-button" type="button">Quick Phone Access</button>
+                </div>
+
+                <form class="site-form auth-form active" id="register-form">
+                    <label>
+                        Full Name
+                        <input type="text" name="name" placeholder="Enter your full name" required>
+                    </label>
+                    <label>
+                        Phone or Email
+                        <input type="text" name="contact" placeholder="Phone number or email" required>
+                    </label>
+                    <label>
+                        Password
+                        <div class="auth-password-wrap">
+                            <input type="password" name="password" placeholder="Create a secure password" required>
+                            <button type="button" class="password-toggle" aria-label="Show password">Show</button>
+                        </div>
+                    </label>
+                    <button type="submit" class="button button-primary">Create Account</button>
+                    <p class="auth-switch">Already have an account? <button type="button" class="auth-switch-button" data-target-tab="login">Login</button></p>
+                </form>
+
+                <form class="site-form auth-form" id="login-form">
+                    <label>
+                        Phone or Email
+                        <input type="text" name="contact" placeholder="Phone number or email" required>
+                    </label>
+                    <label>
+                        Password
+                        <div class="auth-password-wrap">
+                            <input type="password" name="password" placeholder="Enter your password" required>
+                            <button type="button" class="password-toggle" aria-label="Show password">Show</button>
+                        </div>
+                    </label>
+                    <button type="submit" class="button button-primary">Login to CORE</button>
+                    <p class="auth-switch">Don't have an account? <button type="button" class="auth-switch-button" data-target-tab="register">Register</button></p>
+                </form>
+
+                <p class="auth-note" id="auth-feedback">Use this page to create a demo user profile stored in your browser and continue into the CORE dashboard experience.</p>
+            </aside>
+        </section>
+
+        <section class="auth-detail-grid">
+            <article class="auth-detail-card">
+                <p class="core-label">Fast Overview</p>
+                <h2>What you can do after sign in</h2>
+                <ul class="check-list auth-check-list">
+                    <li>Review current asset opportunities and returns</li>
+                    <li>Track withdrawals through the manual approval process</li>
+                    <li>Monitor listed assets and balance updates clearly</li>
+                </ul>
+            </article>
+
+            <article class="auth-detail-card auth-detail-card-accent">
+                <p class="core-label">Classic Access</p>
+                <h2>Designed to feel premium, simple, and trusted.</h2>
+                <p>The authentication page now follows the same signature CORE direction: navy depth, gold shine, glass panels, and strong hover states across every major box.</p>
+                <a href="assets.html" class="button button-primary">Explore Assets</a>
+            </article>
+        </section>
+    </main>
+
+    <a href="https://wa.me/2348034883922" class="whatsapp-float" target="_blank" rel="noreferrer" aria-label="Chat with CORE on WhatsApp">WhatsApp</a>
+
+    <script src="app.js"></script>
+    <script>
+        const authTabs = document.querySelectorAll('.tab-button');
+        const authForms = document.querySelectorAll('.auth-form');
+        const authSwitchButtons = document.querySelectorAll('.auth-switch-button');
+        const passwordToggles = document.querySelectorAll('.password-toggle');
+        const authFeedback = document.getElementById('auth-feedback');
+        const registerForm = document.getElementById('register-form');
+        const loginForm = document.getElementById('login-form');
+
+        function activateTab(tabName) {
+            const targetId = `${tabName}-form`;
+
+            authTabs.forEach((button) => {
+                const isActive = button.dataset.tab === tabName;
+                button.classList.toggle('active', isActive);
+                button.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            });
+
+            authForms.forEach((form) => {
+                form.classList.toggle('active', form.id === targetId);
+            });
+        }
+
+        authTabs.forEach((tab) => {
+            tab.addEventListener('click', () => {
+                activateTab(tab.dataset.tab);
+            });
+        });
+
+        authSwitchButtons.forEach((button) => {
+            button.addEventListener('click', () => {
+                activateTab(button.dataset.targetTab);
+            });
+        });
+
+        passwordToggles.forEach((button) => {
+            button.addEventListener('click', () => {
+                const input = button.previousElementSibling;
+                const showPassword = input.type === 'password';
+                input.type = showPassword ? 'text' : 'password';
+                button.textContent = showPassword ? 'Hide' : 'Show';
+                button.setAttribute('aria-label', showPassword ? 'Hide password' : 'Show password');
+            });
+        });
+
+        registerForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            authFeedback.textContent = 'Account created successfully. Redirecting you to your dashboard...';
+            window.setTimeout(() => {
+                window.location.href = 'dashboard.html';
+            }, 500);
+        });
+
+        loginForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            authFeedback.textContent = 'Login successful. Redirecting you to your dashboard...';
+            window.setTimeout(() => {
+                window.location.href = 'dashboard.html';
+            }, 500);
+        });
+    </script>
+</body>
+</html>

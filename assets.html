@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORE | Asset Listing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand" aria-label="CORE home">
+            <img src="maincore.jpeg" alt="CORE logo" class="nav-logo-image">
+            <span class="nav-logo-text">CORE</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="assets.html">Assets</a></li>
+            <li><a href="list-asset.html">List Assets</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="auth.html">Login</a></li>
+        </ul>
+        <form class="nav-search" action="#" method="get">
+            <input type="search" name="q" placeholder="Search assets" aria-label="Search assets">
+        </form>
+    </nav>
+
+    <main class="page-shell">
+        <section class="page-intro">
+            <p class="eyebrow">Asset Listing</p>
+            <h1>Explore all live assets on CORE.</h1>
+            <p>Each asset shows its funding stage, expected daily income, and manual update status.</p>
+        </section>
+
+        <section class="asset-carousel-shell">
+            <div class="asset-carousel-heading">
+                <div>
+                    <p class="eyebrow">Live Opportunities</p>
+                    <h2>Browse current CORE asset offers</h2>
+                </div>
+                <p class="asset-carousel-hint">Swipe or scroll sideways to explore more assets.</p>
+            </div>
+
+            <section class="asset-grid full-grid asset-carousel" id="asset-list">
+                <article class="asset-card">
+                    <div class="asset-card-top">
+                        <span class="asset-status">Open Funding</span>
+                        <span class="asset-return">Daily Yield</span>
+                    </div>
+                    <h3>Mini Bus</h3>
+                    <p>Steady passenger transport opportunity with route-based daily performance tracking.</p>
+                    <div class="asset-meta">
+                        <span>Raised: N860,000</span>
+                        <span>Target: N2,000,000</span>
+                    </div>
+                    <a href="invest.html" class="button button-primary">View Asset</a>
+                </article>
+
+                <article class="asset-card">
+                    <div class="asset-card-top">
+                        <span class="asset-status">Open Funding</span>
+                        <span class="asset-return">Daily Yield</span>
+                    </div>
+                    <h3>Keke</h3>
+                    <p>Compact transport asset for users seeking lower entry participation with active income flow.</p>
+                    <div class="asset-meta">
+                        <span>Raised: N340,000</span>
+                        <span>Target: N800,000</span>
+                    </div>
+                    <a href="invest.html" class="button button-primary">View Asset</a>
+                </article>
+
+                <article class="asset-card">
+                    <div class="asset-card-top">
+                        <span class="asset-status">Admin Review</span>
+                        <span class="asset-return">Managed Asset</span>
+                    </div>
+                    <h3>Delivery Van</h3>
+                    <p>Commercial logistics asset prepared for managed operations and monitored earnings updates.</p>
+                    <div class="asset-meta">
+                        <span>Raised: N620,000</span>
+                        <span>Target: N1,400,000</span>
+                    </div>
+                    <a href="invest.html" class="button button-primary">View Asset</a>
+                </article>
+
+                <article class="asset-card">
+                    <div class="asset-card-top">
+                        <span class="asset-status">Featured</span>
+                        <span class="asset-return">High Demand</span>
+                    </div>
+                    <h3>Private Fleet</h3>
+                    <p>Multi-vehicle portfolio managed under one structure for wider participation and oversight.</p>
+                    <div class="asset-meta">
+                        <span>Raised: N1,280,000</span>
+                        <span>Target: N3,500,000</span>
+                    </div>
+                    <a href="invest.html" class="button button-primary">View Asset</a>
+                </article>
+
+                <article class="asset-card">
+                    <div class="asset-card-top">
+                        <span class="asset-status">Open Funding</span>
+                        <span class="asset-return">Daily Yield</span>
+                    </div>
+                    <h3>Taxi Unit</h3>
+                    <p>Urban mobility asset positioned for recurring income with admin-controlled reporting.</p>
+                    <div class="asset-meta">
+                        <span>Raised: N510,000</span>
+                        <span>Target: N1,100,000</span>
+                    </div>
+                    <a href="invest.html" class="button button-primary">View Asset</a>
+                </article>
+
+                <article class="asset-card">
+                    <div class="asset-card-top">
+                        <span class="asset-status">Upcoming</span>
+                        <span class="asset-return">Manual Review</span>
+                    </div>
+                    <h3>Shuttle Bus</h3>
+                    <p>Corporate shuttle asset opening soon for users who want broader managed fleet exposure.</p>
+                    <div class="asset-meta">
+                        <span>Raised: N0</span>
+                        <span>Target: N2,800,000</span>
+                    </div>
+                    <a href="invest.html" class="button button-secondary">Join Waitlist</a>
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <a href="https://wa.me/2348034883922" class="whatsapp-float" target="_blank" rel="noreferrer">WhatsApp</a>
+    <script src="app.js"></script>
+</body>
+</html>

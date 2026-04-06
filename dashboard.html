@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORE | User Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand" aria-label="CORE home">
+            <img src="maincore.jpeg" alt="CORE logo" class="nav-logo-image">
+            <span class="nav-logo-text">CORE</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="assets.html">Assets</a></li>
+            <li><a href="list-asset.html">List Assets</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="auth.html">Login</a></li>
+        </ul>
+        <form class="nav-search" action="#" method="get">
+            <input type="search" name="q" placeholder="Search assets" aria-label="Search assets">
+        </form>
+    </nav>
+
+    <main class="page-shell dashboard-page admin-page">
+        <section class="page-intro compact-intro">
+            <p class="eyebrow">User Dashboard</p>
+            <h1 id="dashboard-greeting">Welcome back</h1>
+            <p>Track investments, estimated earnings, available balance, withdrawals, and activity history.</p>
+        </section>
+
+        <section class="stats-grid" id="dashboard-stats"></section>
+
+        <section class="dashboard-layout">
+            <article class="dashboard-card">
+                <div class="card-heading">
+                    <h2>Your Investments</h2>
+                    <div class="button-group">
+                        <a href="invest.html" class="button button-secondary small-button">Invest More</a>
+                        <a href="list-asset.html" class="button button-secondary small-button">List Your Asset</a>
+                    </div>
+                </div>
+                <div id="investment-table"></div>
+            </article>
+
+            <article class="dashboard-card">
+                <div class="card-heading">
+                    <h2>Withdraw Funds</h2>
+                </div>
+                <form class="site-form" id="withdrawal-form">
+                    <label>
+                        Withdrawal Amount
+                        <input type="number" name="amount" min="1000" required>
+                    </label>
+                    <label>
+                        Bank Name
+                        <input type="text" name="bankName" required>
+                    </label>
+                    <label>
+                        Account Number
+                        <input type="text" name="accountNumber" required>
+                    </label>
+                    <label>
+                        Account Name
+                        <input type="text" name="accountName" required>
+                    </label>
+                    <button type="submit" class="button button-primary">Submit Withdrawal</button>
+                </form>
+                <div id="withdrawal-status"></div>
+            </article>
+        </section>
+
+        <section class="dashboard-layout">
+            <article class="dashboard-card">
+                <div class="card-heading">
+                    <h2>Withdrawal Requests</h2>
+                </div>
+                <div id="withdrawal-table"></div>
+            </article>
+            <article class="dashboard-card">
+                <div class="card-heading">
+                    <h2>Transaction / Activity History</h2>
+                </div>
+                <div id="activity-table"></div>
+            </article>
+        </section>
+
+        <section class="page-intro compact-intro">
+            <p class="eyebrow">Admin Controls</p>
+            <h1>Control the CORE MVP manually</h1>
+            <p>Manage assets, investment requests, asset submissions, user records, and withdrawals from the same dashboard workspace.</p>
+        </section>
+
+        <section class="stats-grid" id="admin-stats"></section>
+
+        <section class="dashboard-layout">
+            <article class="dashboard-card">
+                <div class="card-heading">
+                    <h2>Asset Management</h2>
+                </div>
+                <form class="site-form" id="admin-asset-form">
+                    <input type="hidden" name="assetId">
+                    <label>
+                        Name
+                        <input type="text" name="name" required>
+                    </label>
+                    <label>
+                        Type
+                        <input type="text" name="type" required>
+                    </label>
+                    <label>
+                        Total Cost
+                        <input type="number" name="totalCost" required>
+                    </label>
+                    <label>
+                        Amount Raised
+                        <input type="number" name="amountRaised" required>
+                    </label>
+                    <label>
+                        Expected Daily Income
+                        <input type="number" name="dailyIncome" required>
+                    </label>
+                    <label>
+                        Description
+                        <textarea name="description" rows="4" required></textarea>
+                    </label>
+                    <label>
+                        Image URL / File Name
+                        <input type="text" name="image" value="Image1.jpeg" required>
+                    </label>
+                    <label>
+                        Status
+                        <select name="status" required>
+                            <option value="Funding">Funding</option>
+                            <option value="Active">Active</option>
+                            <option value="Closed">Closed</option>
+                        </select>
+                    </label>
+                    <button type="submit" class="button button-primary">Save Asset</button>
+                </form>
+                <div id="admin-asset-table"></div>
+            </article>
+
+            <article class="dashboard-card">
+                <div class="card-heading">
+                    <h2>Manual Data Control</h2>
+                </div>
+                <p class="table-note">Use the asset form to update funding totals, income estimates, descriptions, and status. User balances, earnings, and withdrawals below are all editable through these tables.</p>
+
+                <h3 class="subheading">Investment Requests</h3>
+                <div id="admin-investments-table"></div>
+
+                <h3 class="subheading">Asset Submissions</h3>
+                <div id="admin-submissions-table"></div>
+
+                <h3 class="subheading">Users</h3>
+                <div id="admin-users-table"></div>
+
+                <h3 class="subheading">Withdrawals</h3>
+                <div id="admin-withdrawals-table"></div>
+            </article>
+        </section>
+    </main>
+
+    <a href="https://wa.me/2348034883922" class="whatsapp-float" target="_blank" rel="noreferrer" aria-label="Chat with CORE on WhatsApp">WhatsApp</a>
+    <script src="app.js"></script>
+</body>
+</html>
